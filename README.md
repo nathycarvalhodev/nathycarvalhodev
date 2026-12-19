@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1e3a8a,50:6d28d9,100:db2777&height=220&section=header&text=Nath%C3%A1lia%20Carvalho&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Desenvolvedora%20Fullstack%20%7C%20IA%2C%20Automa%C3%A7%C3%A3o%20e%20Sistemas%20%7C%20PCD&descAlignY=58&descSize=19" alt="Nathália Carvalho, Desenvolvedora Fullstack, IA, Automação e Sistemas" width="100%"/>
 
-[![Portfólio](https://img.shields.io/badge/Meu_portfólio-6d28d9?style=for-the-badge&logo=googlechrome&logoColor=white)](https://nathycarvalho13.github.io/)
+[![Portfólio](https://img.shields.io/badge/Meu_portfólio-6d28d9?style=for-the-badge&logo=googlechrome&logoColor=white)](https://nathycarvalhodev.github.io/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nathalia-carvalho-de-albuquerque/)
 [![Lattes](https://img.shields.io/badge/Currículo_Lattes-1e3a8a?style=for-the-badge&logo=googlescholar&logoColor=white)](https://lattes.cnpq.br/1680052812892134)
 [![E-mail](https://img.shields.io/badge/E--mail-db2777?style=for-the-badge&logo=gmail&logoColor=white)](mailto:nathycarvalhoflu@gmail.com)
@@ -28,7 +28,7 @@ Você pode abrir e testar cada um. O código completo fica guardado comigo, para
 ### Sensória
 Sistema de gestão para uma rede de SPAs com 5 unidades. Agenda, clientes, profissionais, clubes de assinatura, financeiro e WhatsApp num lugar só.
 
-[![Testar o Sensória](https://img.shields.io/badge/Acessar_e_testar-6d28d9?style=for-the-badge)](https://nathycarvalho13.github.io/sensoria/)
+[![Testar o Sensória](https://img.shields.io/badge/Acessar_e_testar-6d28d9?style=for-the-badge)](https://nathycarvalhodev.github.io/sensoria/)
 
 </td>
 <td width="50%" valign="top">
@@ -36,7 +36,7 @@ Sistema de gestão para uma rede de SPAs com 5 unidades. Agenda, clientes, profi
 ### PontoHub
 Gestão de projetos, demandas, clientes e operação comercial, com automações, integrações e recursos de IA.
 
-[![Testar o PontoHub](https://img.shields.io/badge/Acessar_e_testar-1e40af?style=for-the-badge)](https://nathycarvalho13.github.io/pontohub/)
+[![Testar o PontoHub](https://img.shields.io/badge/Acessar_e_testar-1e40af?style=for-the-badge)](https://nathycarvalhodev.github.io/pontohub/)
 
 </td>
 </tr>
@@ -46,7 +46,7 @@ Gestão de projetos, demandas, clientes e operação comercial, com automações
 ### Besouro SIS
 Gestão educacional, empresarial e de pessoas. Cursos, turmas, matrículas, certificados e relatórios.
 
-[![Testar o Besouro SIS](https://img.shields.io/badge/Acessar_e_testar-7c3aed?style=for-the-badge)](https://nathycarvalho13.github.io/besouro-sis/)
+[![Testar o Besouro SIS](https://img.shields.io/badge/Acessar_e_testar-7c3aed?style=for-the-badge)](https://nathycarvalhodev.github.io/besouro-sis/)
 
 </td>
 <td width="50%" valign="top">
@@ -54,7 +54,7 @@ Gestão educacional, empresarial e de pessoas. Cursos, turmas, matrículas, cert
 ### Gestor Empreendedor
 Plataforma de cursos online para capacitar gestores públicos, com certificados que dá para verificar.
 
-[![Testar o Gestor Empreendedor](https://img.shields.io/badge/Acessar_e_testar-db2777?style=for-the-badge)](https://nathycarvalho13.github.io/gestor-empreendedor/)
+[![Testar o Gestor Empreendedor](https://img.shields.io/badge/Acessar_e_testar-db2777?style=for-the-badge)](https://nathycarvalhodev.github.io/gestor-empreendedor/)
 
 </td>
 </tr>
@@ -127,7 +127,7 @@ Também publico pesquisa. Meu artigo mais recente, como primeira autora, foi ace
 ### Quer falar comigo?
 
 [![LinkedIn](https://img.shields.io/badge/Me_chama_no_LinkedIn-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nathalia-carvalho-de-albuquerque/)
-[![Portfólio](https://img.shields.io/badge/Ver_meu_portfólio-6d28d9?style=for-the-badge)](https://nathycarvalho13.github.io/)
+[![Portfólio](https://img.shields.io/badge/Ver_meu_portfólio-6d28d9?style=for-the-badge)](https://nathycarvalhodev.github.io/)
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:db2777,50:6d28d9,100:1e3a8a&height=110&section=footer" alt="" width="100%"/>
 
