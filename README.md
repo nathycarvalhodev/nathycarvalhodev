@@ -1,106 +1,74 @@
-# Ola mundo! Meu nome é Nathália 👋
-💻 Sou uma desenvolvedora Full-stack mas prefiro trabalhar com Front-end.
+# Nathália Carvalho de Albuquerque
 
-🌱 Atualmente estou aprendendo **C#** e explorando **ASP.NET MVC** e **Node.js**.
+**Desenvolvedora Fullstack | Automação, IA & Dados | PCD**
 
-![Profile Banner](https://via.placeholder.com/1200x300?text=Bem-vindo+ao+meu+GitHub)
+Desenvolvedora fullstack e professora de Biologia, do Rio de Janeiro. Construo sistemas web, automações e soluções com IA que organizam operações reais: educação, gestão de projetos, comercial e atendimento.
 
-### 📞 Contato
-- **Telefone:** +55 21 9 7910 5604
-- **Email:** [nathycarvalhoflu@gmail.com](mailto:nathycarvalhoflu@gmail.com)
-- **LinkedIn:** [linkedin.com/in/nathalia-carvalho-de-albuquerque/](https://www.linkedin.com/in/nathalia-carvalho-de-albuquerque/)
-- **GitHub:** [github.com/nathycarvalho13](https://github.com/nathycarvalho13)
-- **Localização:** Brasil
+Minha base é dupla: Licenciatura em Ciências Biológicas pela UERJ e Engenharia de Software em andamento. Isso me dá repertório técnico e uma comunicação clara, de quem ensina há mais de 6 anos.
 
----
+## Projetos em destaque
 
-## 🎯 Objetivo
+### Sensória
+Sistema de gestão integrada para rede de SPAs: unidades, agendamentos, clientes, profissionais, clubes, financeiro e WhatsApp.
 
-Busco estágio em programação ou uma posição júnior onde possa aplicar e expandir meus conhecimentos em desenvolvimento web.
+- 186 páginas, 134 migrations SQL e 9 funções serverless
+- React, TypeScript e PostgreSQL
+- Vitrine: https://github.com/nathycarvalho13/sensoria-showcase
 
-## 🔧 Tecnologias e Habilidades
+### Gestor Empreendedor
+Plataforma de cursos online para capacitação de gestores públicos, com certificados digitais verificáveis.
 
-- **Linguagens:** JavaScript, C#
-- **Frameworks e Bibliotecas:** React, NodeJS, .NET Core
-- **Banco de Dados:** MySQL, PostgreSQL, Oracle
-- **Ferramentas:** Power BI, Figma, Git, GitHub
-- **Metodologias:** Kanban, Scrum
+- 44 páginas, 88 migrations SQL e 9 funções serverless
+- React, TypeScript e PostgreSQL
+- Vitrine: https://github.com/nathycarvalho13/gestor-empreendedor-showcase
 
----
+### PontoHub
+Plataforma de gestão de projetos, demandas, clientes e operação comercial, com automações, integrações e recursos de IA.
 
-## 📚 Formação
+- 76 páginas, 234 migrations SQL e 31 funções serverless
+- React, TypeScript, PostgreSQL, React Flow e IA aplicada
+- Vitrine: https://github.com/nathycarvalho13/pontohub-showcase
 
-- **Engenharia de Software** - Universidade Estácio de Sá (Cursando, conclusão prevista para Dezembro de 2026)
-- **Ciências Biológicas** - Universidade do Estado do Rio de Janeiro (Cursando, conclusão prevista para Junho de 2025)
+### Besouro SIS
+Sistema integrado de gestão educacional, empresarial e de pessoas, da matrícula ao relatório de impacto.
 
----
+- 48 páginas, 97 migrations SQL e 3 funções serverless
+- React, TypeScript, PostgreSQL, relatórios e certificados
+- Vitrine: https://github.com/nathycarvalho13/besouro-sis-showcase
 
-## 🏆 Experiência Profissional
+> Os códigos completos desses sistemas ficam em repositórios privados, para proteger a implementação e os dados das operações. As vitrines públicas mostram problema, solução, arquitetura, escala e meu papel em cada projeto.
 
-- **Estagiária de dados** - Brasil Center Comunicações
-  - Análise de dados, criação de dashboards e relatórios gerenciais utilizando Excel, Power BI e SQL.
-  
+## Experiência
 
----
+- **Territorialize** — Desenvolvedora Fullstack, Automações e IA; liderança da equipe júnior e de projetos de automação e IA em produção
+- **XPN Digital** — Estágio em desenvolvimento e automação
+- **Brasil Center / Grupo Claro** — Estágio em dados (MIS)
+- **INPAR** — Professora de Biologia em pré-vestibular
 
-## 🚀 Projetos
+## Stack
 
-### 1. **Portfólio de Desenvolvimento Web**
-   - **Descrição:** Meu primeiro portfólio destacando minhas habilidades em desenvolvimento web.
-   - **Tecnologias:** HTML, CSS, JavaScript
-   - **Link:** [Visualizar Portfólio](https://your-portfolio-link.com)
+- **Linguagens:** JavaScript, TypeScript, Python, SQL, C# (básico)
+- **Front-end:** React, Vite, Tailwind CSS, HTML e CSS
+- **Back-end e dados:** Node.js, APIs REST, PostgreSQL, Power BI
+- **Automação e IA:** n8n, Make, LLMs, agentes de IA, RAG e LangChain
+- **Ferramentas:** Git, GitHub, Docker e Figma
 
-### 2. **Bleach Website**
-   - **Descrição:** Site sobre o anime/mangá Bleach com informações sobre personagens e música de fundo automática.
-   - **Tecnologias:** HTML, CSS, JavaScript
-   - **Link:** [Visualizar Projeto](https://bleach-website.vercel.app/)
+## Formação
 
-### 3. **Relógio Digital Global**
-   - **Descrição:** Aplicativo web que exibe a hora atual em diferentes fusos horários com interface responsiva.
-   - **Tecnologias:** HTML, CSS, JavaScript
-   - **Link:** [Visualizar Projeto](https://relogio-digital-global.vercel.app/)
+- Licenciatura em Ciências Biológicas — UERJ, concluída em 2025, TCC nota 10,0
+- Engenharia de Software — Estácio, em andamento, previsão de conclusão em 2027
+- Especializações lato sensu em Computação em Nuvem, Novas Tecnologias Educacionais e Neurociências
 
-### 4. **Site OBoticário**
-   - **Descrição:** Página web apresentando produtos da marca OBoticário com carrossel de imagens e formulário de contato.
-   - **Tecnologias:** HTML, CSS, JavaScript
-   - **Link:** [Visualizar Projeto](https://site-o-boticario.vercel.app/)
+## Projetos anteriores
 
-### 5. **ContraCheque**
-   - **Descrição:** Sistema de cálculo de contracheque desenvolvido em C# com funcionalidades de cálculo de impostos e férias.
-   - **Tecnologias:** C#, .NET Core
-   - **Link:** [Visualizar Projeto](https://github.com/nathycarvalho13/contracheque)
+- [Bateria Virtual](https://github.com/nathycarvalho13/Bateria_Virtual) — HTML, CSS e JavaScript
+- [Star Wars](https://github.com/nathycarvalho13/Star-Wars) — consumo da API SWAPI
+- [Relógio Digital Global](https://github.com/nathycarvalho13/relogio_digital_global) — fusos horários em tempo real
+- [ContraChequeApp](https://github.com/nathycarvalho13/ContraChequeApp) — cálculo de contracheque em C#
+- [Site OBoticário](https://github.com/nathycarvalho13/Site_OBoticario) — página de produtos com carrossel
 
-### 6. **Star-Wars Website**
-   - **Descrição:** Site que exibe informações sobre personagens de Star Wars usando a API SWAPI.
-   - **Tecnologias:** HTML, CSS, JavaScript
-   - **Link:** [Visualizar Projeto](https://star-wars-personagens.vercel.app/)
+## Contato
 
-demais projetos você encontra em meu portfolio: https://portfolio-projetos-omega.vercel.app/
----
-
-## 🏅 Cursos Complementares
-
-- **Aprenda a Programar em C# com Orientação a Objetos** - Alura
-- **Programa Desenvolve - Edição 2024** - Grupo Boticário
-- **Profissão Programador (Full Stack)** - Paulo Borges
-- **Introdução à Lógica de Programação** - Firjan Senai Maracanã
-
----
-
-## 📬 Vamos Conectar?
-
-Estou sempre aberta a novas conexões e oportunidades! Sinta-se à vontade para me enviar uma mensagem ou conectar-se comigo nas redes sociais.
-
-📧 **Email**: [nathycarvalhoflu@gmail.com](mailto:nathycarvalhoflu@gmail.com)  
-🔗 **LinkedIn**: [nathalia-carvalho-de-albuquerque](https://www.linkedin.com/in/nathalia-carvalho-de-albuquerque/)  
-🔗 **GitHub**: [nathycarvalho13](https://github.com/nathycarvalho13)  
-
-
----
-
-
-
----
-
-**Obrigado por visitar meu perfil!** 🚀
-
+- LinkedIn: https://www.linkedin.com/in/nathalia-carvalho-de-albuquerque/
+- E-mail: nathycarvalhoflu@gmail.com
+- Rio de Janeiro/RJ, Brasil
