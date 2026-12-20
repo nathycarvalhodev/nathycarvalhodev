@@ -2,7 +2,7 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1e3a8a,50:6d28d9,100:7c3aed&height=220&section=header&text=Nath%C3%A1lia%20Carvalho&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Biologist%20%2B%20Fullstack%20Developer&descAlignY=58&descSize=20" alt="Nathália Carvalho, Biologist and Fullstack Developer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1e3a8a,50:6d28d9,100:7c3aed&height=220&section=header&text=Nath%C3%A1lia%20Carvalho&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Biologist%20%2B%20Software%20Engineer&descAlignY=58&descSize=20" alt="Nathália Carvalho, Biologist and Software Engineer" width="100%"/>
 
 [![Portfolio](https://img.shields.io/badge/My_portfolio-6d28d9?style=for-the-badge)](https://nathycarvalhodev.github.io/) [![LinkedIn](https://img.shields.io/badge/LinkedIn-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nathalia-carvalho-de-albuquerque/) [![Lattes](https://img.shields.io/badge/Lattes_CV-1e3a8a?style=for-the-badge)](https://lattes.cnpq.br/1680052812892134) [![Email](https://img.shields.io/badge/Email-6d28d9?style=for-the-badge&logo=gmail&logoColor=white)](mailto:nathycarvalhoflu@gmail.com)
 
@@ -12,38 +12,38 @@
 
 ## Hi, I am Nathália
 
-I am a fullstack developer working with automation and AI in production. I build complete systems, from the database to the screen, and workflows that organize business operations and reduce manual work.
+I am a software engineer and fullstack developer, studying Software Engineering at Estácio, in the 8th term, working with automation and AI in production. I build complete systems, from the database to the screen, and workflows that organize business operations and reduce manual work.
 
 At Territorialize, I led the junior automation and AI team and delivered systems used in daily operations. I am also a biologist from UERJ, with a final thesis graded 10.0 on bioinformatics in social networks. This combination helps me in bioinformatics and educational technology, where I understand the science, the data and the learner.
 
 ## Main projects
 
-Each project has a live system to open and test and a showcase with a complete description, problem, solution, screens and results.
+Each project has a live system to open and test and a GitHub page with a complete description, problem, solution, screens and results.
 
 ### Sensória
 Integrated management for a spa network, with scheduling, clients, professionals, clubs, finance and communication in one place.
 
-[![Open and test](https://img.shields.io/badge/Open_and_test-6d28d9?style=for-the-badge)](https://nathycarvalhodev.github.io/sensoria/) [![View showcase](https://img.shields.io/badge/View_showcase-1e40af?style=for-the-badge&logo=github&logoColor=white)](https://github.com/nathycarvalhodev/sensoria-showcase)
+[![Open and test](https://img.shields.io/badge/Open_and_test-6d28d9?style=for-the-badge)](https://nathycarvalhodev.github.io/sensoria/) [![View on GitHub](https://img.shields.io/badge/View_on_GitHub-1e40af?style=for-the-badge&logo=github&logoColor=white)](https://github.com/nathycarvalhodev/sensoria-showcase)
 
 ### PontoHub
 Project, demand, client and operations management, with automations, integrations and AI features.
 
-[![Open and test](https://img.shields.io/badge/Open_and_test-6d28d9?style=for-the-badge)](https://nathycarvalhodev.github.io/pontohub/) [![View showcase](https://img.shields.io/badge/View_showcase-1e40af?style=for-the-badge&logo=github&logoColor=white)](https://github.com/nathycarvalhodev/pontohub-showcase)
+[![Open and test](https://img.shields.io/badge/Open_and_test-6d28d9?style=for-the-badge)](https://nathycarvalhodev.github.io/pontohub/) [![View on GitHub](https://img.shields.io/badge/View_on_GitHub-1e40af?style=for-the-badge&logo=github&logoColor=white)](https://github.com/nathycarvalhodev/pontohub-showcase)
 
 ### Besouro SIS
 Education, business and people management, with classes, enrollments, certificates and reports.
 
-[![Open and test](https://img.shields.io/badge/Open_and_test-6d28d9?style=for-the-badge)](https://nathycarvalhodev.github.io/besouro-sis/) [![View showcase](https://img.shields.io/badge/View_showcase-1e40af?style=for-the-badge&logo=github&logoColor=white)](https://github.com/nathycarvalhodev/besouro-sis-showcase)
+[![Open and test](https://img.shields.io/badge/Open_and_test-6d28d9?style=for-the-badge)](https://nathycarvalhodev.github.io/besouro-sis/) [![View on GitHub](https://img.shields.io/badge/View_on_GitHub-1e40af?style=for-the-badge&logo=github&logoColor=white)](https://github.com/nathycarvalhodev/besouro-sis-showcase)
 
 ### Gestor Empreendedor
 Online course platform for public managers, with progress, surveys and verifiable certificates.
 
-[![Open and test](https://img.shields.io/badge/Open_and_test-6d28d9?style=for-the-badge)](https://nathycarvalhodev.github.io/gestor-empreendedor/) [![View showcase](https://img.shields.io/badge/View_showcase-1e40af?style=for-the-badge&logo=github&logoColor=white)](https://github.com/nathycarvalhodev/gestor-empreendedor-showcase)
+[![Open and test](https://img.shields.io/badge/Open_and_test-6d28d9?style=for-the-badge)](https://nathycarvalhodev.github.io/gestor-empreendedor/) [![View on GitHub](https://img.shields.io/badge/View_on_GitHub-1e40af?style=for-the-badge&logo=github&logoColor=white)](https://github.com/nathycarvalhodev/gestor-empreendedor-showcase)
 
 ### TalentoFlow
 Automated hiring workflow with AI resume screening, cultural fit and a talent pool.
 
-[![Open and test](https://img.shields.io/badge/Open_and_test-6d28d9?style=for-the-badge)](https://nathycarvalhodev.github.io/talentoflow/) [![View showcase](https://img.shields.io/badge/View_showcase-1e40af?style=for-the-badge&logo=github&logoColor=white)](https://github.com/nathycarvalhodev/talentoflow-showcase)
+[![Open and test](https://img.shields.io/badge/Open_and_test-6d28d9?style=for-the-badge)](https://nathycarvalhodev.github.io/talentoflow/) [![View on GitHub](https://img.shields.io/badge/View_on_GitHub-1e40af?style=for-the-badge&logo=github&logoColor=white)](https://github.com/nathycarvalhodev/talentoflow-showcase)
 
 
 ## Other projects I joined and led

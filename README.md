@@ -2,7 +2,7 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1e3a8a,50:6d28d9,100:7c3aed&height=220&section=header&text=Nath%C3%A1lia%20Carvalho&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Bi%C3%B3loga%20%2B%20Desenvolvedora%20Fullstack&descAlignY=58&descSize=20" alt="Nathália Carvalho, Bióloga e Desenvolvedora Fullstack" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1e3a8a,50:6d28d9,100:7c3aed&height=220&section=header&text=Nath%C3%A1lia%20Carvalho&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Bi%C3%B3loga%20%2B%20Engenheira%20de%20Software&descAlignY=58&descSize=20" alt="Nathália Carvalho, Bióloga e Engenheira de Software" width="100%"/>
 
 [![Portfólio](https://img.shields.io/badge/Meu_portfólio-6d28d9?style=for-the-badge)](https://nathycarvalhodev.github.io/) [![LinkedIn](https://img.shields.io/badge/LinkedIn-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nathalia-carvalho-de-albuquerque/) [![Lattes](https://img.shields.io/badge/Currículo_Lattes-1e3a8a?style=for-the-badge)](https://lattes.cnpq.br/1680052812892134) [![E-mail](https://img.shields.io/badge/E--mail-6d28d9?style=for-the-badge&logo=gmail&logoColor=white)](mailto:nathycarvalhoflu@gmail.com)
 
@@ -12,38 +12,38 @@
 
 ## Oi, eu sou a Nathália
 
-Sou desenvolvedora fullstack e trabalho com automação e IA em produção. Construo sistemas completos, do banco de dados à tela, e fluxos que organizam a operação de empresas e reduzem trabalho manual.
+Sou engenheira de software e desenvolvedora fullstack, curso Engenharia de Software na Estácio, no 8º período, e trabalho com automação e IA em produção. Construo sistemas completos, do banco de dados à tela, e fluxos que organizam a operação de empresas e reduzem trabalho manual.
 
 Na Territorialize, liderei a equipe júnior de automação e IA e conduzi entregas de sistemas usados no dia a dia. Também sou bióloga pela UERJ, com TCC nota 10,0 sobre bioinformática nas redes. Essa combinação me ajuda em bioinformática e tecnologia educacional, onde entendo a ciência, os dados e quem aprende.
 
 ## Projetos principais
 
-Cada projeto tem sistema para abrir e testar e vitrine com descrição completa, problema, solução, telas e resultados.
+Cada projeto tem sistema para abrir e testar e página no GitHub com descrição completa, problema, solução, telas e resultados.
 
 ### Sensória
 Gestão integrada para rede de SPAs, com agenda, clientes, profissionais, clubes, financeiro e comunicação em um só lugar.
 
-[![Acessar e testar](https://img.shields.io/badge/Acessar_e_testar-6d28d9?style=for-the-badge)](https://nathycarvalhodev.github.io/sensoria/) [![Ver vitrine](https://img.shields.io/badge/Ver_vitrine-1e40af?style=for-the-badge&logo=github&logoColor=white)](https://github.com/nathycarvalhodev/sensoria-showcase)
+[![Acessar e testar](https://img.shields.io/badge/Acessar_e_testar-6d28d9?style=for-the-badge)](https://nathycarvalhodev.github.io/sensoria/) [![Ver no GitHub](https://img.shields.io/badge/Ver_no_GitHub-1e40af?style=for-the-badge&logo=github&logoColor=white)](https://github.com/nathycarvalhodev/sensoria-showcase)
 
 ### PontoHub
 Gestão de projetos, demandas, clientes e operação, com automações, integrações e recursos de IA.
 
-[![Acessar e testar](https://img.shields.io/badge/Acessar_e_testar-6d28d9?style=for-the-badge)](https://nathycarvalhodev.github.io/pontohub/) [![Ver vitrine](https://img.shields.io/badge/Ver_vitrine-1e40af?style=for-the-badge&logo=github&logoColor=white)](https://github.com/nathycarvalhodev/pontohub-showcase)
+[![Acessar e testar](https://img.shields.io/badge/Acessar_e_testar-6d28d9?style=for-the-badge)](https://nathycarvalhodev.github.io/pontohub/) [![Ver no GitHub](https://img.shields.io/badge/Ver_no_GitHub-1e40af?style=for-the-badge&logo=github&logoColor=white)](https://github.com/nathycarvalhodev/pontohub-showcase)
 
 ### Besouro SIS
 Gestão educacional, empresarial e de pessoas, com turmas, matrículas, certificados e relatórios.
 
-[![Acessar e testar](https://img.shields.io/badge/Acessar_e_testar-6d28d9?style=for-the-badge)](https://nathycarvalhodev.github.io/besouro-sis/) [![Ver vitrine](https://img.shields.io/badge/Ver_vitrine-1e40af?style=for-the-badge&logo=github&logoColor=white)](https://github.com/nathycarvalhodev/besouro-sis-showcase)
+[![Acessar e testar](https://img.shields.io/badge/Acessar_e_testar-6d28d9?style=for-the-badge)](https://nathycarvalhodev.github.io/besouro-sis/) [![Ver no GitHub](https://img.shields.io/badge/Ver_no_GitHub-1e40af?style=for-the-badge&logo=github&logoColor=white)](https://github.com/nathycarvalhodev/besouro-sis-showcase)
 
 ### Gestor Empreendedor
 Plataforma de cursos online para gestores públicos, com progresso, pesquisas e certificados verificáveis.
 
-[![Acessar e testar](https://img.shields.io/badge/Acessar_e_testar-6d28d9?style=for-the-badge)](https://nathycarvalhodev.github.io/gestor-empreendedor/) [![Ver vitrine](https://img.shields.io/badge/Ver_vitrine-1e40af?style=for-the-badge&logo=github&logoColor=white)](https://github.com/nathycarvalhodev/gestor-empreendedor-showcase)
+[![Acessar e testar](https://img.shields.io/badge/Acessar_e_testar-6d28d9?style=for-the-badge)](https://nathycarvalhodev.github.io/gestor-empreendedor/) [![Ver no GitHub](https://img.shields.io/badge/Ver_no_GitHub-1e40af?style=for-the-badge&logo=github&logoColor=white)](https://github.com/nathycarvalhodev/gestor-empreendedor-showcase)
 
 ### TalentoFlow
 Fluxo de RH automatizado com triagem de currículos por IA, fit cultural e banco de talentos.
 
-[![Acessar e testar](https://img.shields.io/badge/Acessar_e_testar-6d28d9?style=for-the-badge)](https://nathycarvalhodev.github.io/talentoflow/) [![Ver vitrine](https://img.shields.io/badge/Ver_vitrine-1e40af?style=for-the-badge&logo=github&logoColor=white)](https://github.com/nathycarvalhodev/talentoflow-showcase)
+[![Acessar e testar](https://img.shields.io/badge/Acessar_e_testar-6d28d9?style=for-the-badge)](https://nathycarvalhodev.github.io/talentoflow/) [![Ver no GitHub](https://img.shields.io/badge/Ver_no_GitHub-1e40af?style=for-the-badge&logo=github&logoColor=white)](https://github.com/nathycarvalhodev/talentoflow-showcase)
 
 
 ## Outros projetos que participei e liderei
